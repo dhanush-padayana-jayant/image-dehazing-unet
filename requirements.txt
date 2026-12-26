@@ -1,4 +1,9 @@
 torch
 torchvision
+tensorflow
+scikit-image
+scikit-learn
+opencv-python
+numpy
 pillow
 matplotlib
